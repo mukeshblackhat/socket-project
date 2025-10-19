@@ -1,0 +1,22 @@
+{
+  "name": "collaborative-editor-server",
+  "version": "1.0.0",
+  "description": "Backend server for real-time collaborative document editor",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["socket.io", "real-time", "collaborative"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
